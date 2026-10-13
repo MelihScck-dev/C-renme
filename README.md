@@ -1,4 +1,4 @@
-# Selam, ben [Adın] 👋
+# Selam, ben [Melih Mahmut] 👋
 
 Bilgisayar Programcılığı okuyorum. Kod yazarken hata mesajlarıyla kavga etmek benim için artık günlük rutin, ama o hataları çözdüğüm an hâlâ çok keyif veriyor.
 
@@ -29,6 +29,6 @@ Hepsi öğrenme sürecinin bir parçası, yani mükemmel değil ama her gün bir
 Bir proje hakkında fikrin varsa, öneri vermek istersen ya da sadece sohbet etmek istersen yaz:
 
 **LinkedIn:** [linkin]
-**E-posta:** [e-postan]
+**E-posta:** [saricicekmelihmahmut@gmail.com]
 
 *Önce öğren, sonra anla, sonra koru.* 🛡️
