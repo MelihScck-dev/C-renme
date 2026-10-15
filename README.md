@@ -28,7 +28,7 @@ Hepsi öğrenme sürecinin bir parçası, yani mükemmel değil ama her gün bir
 
 Bir proje hakkında fikrin varsa, öneri vermek istersen ya da sadece sohbet etmek istersen yaz:
 
-**LinkedIn:** [linkin]
+**LinkedIn:** [www.linkedin.com/in/melih-mahmut-sarıçiçek-732404440]
 **E-posta:** [saricicekmelihmahmut@gmail.com]
 
 *Önce öğren, sonra anla, sonra koru.* 🛡️
